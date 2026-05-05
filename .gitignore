@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Auth sessions WhatsApp — JANGAN di-commit ke Git!
+# Railway pakai volume/env untuk ini
+auth_states/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
